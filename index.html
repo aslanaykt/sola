@@ -1,4 +1,4 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>SOLA Tablet</title>
+<!DOCTYPE html><html lang="en" class="ix"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>SOLA Tablet</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Urbanist:wght@300;400;500;600;700&family=IBM+Plex+Mono:wght@300;400;500&display=swap">
 <style>
@@ -565,6 +565,269 @@ html.fs-open,html.fs-open body{overflow:hidden}
 .rotup{margin-top:26px;background:transparent;border:1px solid var(--line);color:var(--reed);border-radius:999px;padding:10px 18px;font:500 14px var(--f-body);cursor:pointer}
 @media (prefers-reduced-motion:reduce){.rotph{animation:none;transform:rotate(-90deg)}.rotscr{animation:none;opacity:1}.rotarr{animation:none}}
 </style>
+<style id="v7">
+/* v7 · readable on every screen: nothing under 12 px, one layout per window shape.
+   --u is set by fit(): how many device units make one pixel on the glass */
+.fit>.inner{--p:calc(var(--u,1)*1px);--t:max(16.5px,calc(12.3*var(--p)))}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+html:not(.embed) .wrap{max-width:1360px;padding-left:max(28px,env(safe-area-inset-left,0px));padding-right:max(28px,env(safe-area-inset-right,0px));padding-block:24px 44px}
+.ix:not(.embed) .wrap{max-width:1760px}
+.eyebrow{font-size:12.5px!important;letter-spacing:.14em!important}
+.pfwrap .k2,#trip .pfwrap .k2{font-size:12.5px;letter-spacing:.12em!important;color:#A0A9A2;align-items:center;min-height:30px;margin-bottom:10px}
+.pfwrap .k2>span:last-child:not(.k2r){text-transform:none;letter-spacing:.02em!important;font-size:14px}
+.k2t{color:#8C968E}
+.tbopen,.fsbtn{font:600 13.5px var(--f-body);letter-spacing:0;text-transform:none;padding:7px 14px;min-height:32px}
+.chip{font-size:14px;min-height:38px;padding:8px 16px}
+.cap{font-size:15px}
+.list .n{font-size:13px}.list b{font-size:16px}.list small{font-size:14px}
+.foot{font-size:13.5px}
+.tb,.tp-link,.chip,.tbopen,.fsbtn,.tchk button,.pill,.cbtn,.gbtn,.list button{transition:background-color .2s,border-color .2s,transform .12s}
+.tb:active,.tp-link:active,.chip:active,.pill:active{transform:scale(.98)}
+
+/* tablet page: head on one line, tablet as large as the window allows */
+.ix .tp-head{flex-wrap:nowrap;align-items:flex-end;gap:14px 40px;margin:0 0 16px}
+.ix .tp-head .eyebrow{margin-bottom:9px}
+.ix .tp-head h1{font-size:clamp(27px,2.9vw,42px);letter-spacing:-.02em;margin:0 0 7px}
+.ix .tp-head p{max-width:none;font-size:16px;line-height:1.45;color:#A3ACA5;text-wrap:pretty}
+.ix .tp-actions{flex:none;flex-wrap:nowrap}
+.ix .tp-link{font-size:15px;font-weight:600;padding:0 18px;white-space:nowrap}
+.ix #tpPlay{border-color:rgba(226,181,83,.55);color:var(--sun)}
+.ix #tpPlay:hover{border-color:var(--sun);background:rgba(226,181,83,.08)}
+.ix #tpPlay[aria-pressed="true"]{background:var(--sun);border-color:var(--sun);color:var(--pond)}
+.ix #trip{display:flex;flex-direction:column}
+.ix #tripList{order:1;margin-bottom:12px!important;padding-bottom:0}
+.ix .trprog{order:2;margin-bottom:14px}
+.ix #trip>.cap{order:3}
+.ix .tripgrid{order:4}
+#tripList button{min-width:0;padding:12px 14px;grid-template-columns:28px 1fr}
+#tripList small{margin-top:2px}
+#trip .stage{padding:14px 16px 16px;border-radius:20px}
+#trip .pfwrap{margin:0 0 4px!important}
+.tripgrid{align-items:stretch!important}
+.tripside .stage{display:flex;flex-direction:column}
+.tripside .stage:first-child{flex:1 1 0}
+.tripside #tripPf{flex:1;position:relative;min-height:160px;border-radius:12px;overflow:hidden}
+.tripside #tripPf svg{position:absolute;inset:0;width:100%;height:100%;border-radius:12px}
+.ix .sysnext{margin-top:22px}
+.sysnext span{font-size:15px}
+@media(min-width:1000px){
+  .ix #trip>.cap{display:none}
+  .ix:not(.embed) #trip{--tw:max(730px,min(calc(min(100vw,1760px) - 436px),calc((100svh - 351px)*1.515)))}
+  .ix:not(.embed) .tripgrid{grid-template-columns:calc(var(--tw) + 34px) minmax(0,1fr)!important}
+  .ix #tbFit{max-width:none}
+  .embed .tripgrid{grid-template-columns:minmax(0,1fr) clamp(320px,29%,390px)!important}
+  .sys .tripgrid{grid-template-columns:minmax(0,1fr) clamp(330px,33%,440px)!important}
+  .sys #trip .stage .fsbtn{position:absolute;right:16px;top:13px;margin:0}.sys #trip .k2r{padding-right:128px}
+  .sys #tbFit{max-width:calc((100svh - 120px)*1.515)}
+}
+@media(min-width:1000px) and (max-height:799px){
+  .ix:not(.embed) .wrap{padding-top:13px}
+  .ix .tp-head{margin-bottom:8px}.ix #tripList{margin-bottom:8px!important}.ix .trprog{margin-bottom:10px}
+  #trip .stage{padding:9px 16px 14px}#trip .pfwrap .k2{margin-bottom:5px}
+  .ix:not(.embed) #tripList small{display:none}
+  .ix:not(.embed) #tripList button{padding:9px 14px}
+  .ix:not(.embed) #trip{--tw:max(730px,min(calc(min(100vw,1760px) - 436px),calc((100svh - 252px)*1.515)))}
+}
+/* middle-sized windows: the column beside the tablet always keeps room for the shore unit */
+@media(min-width:1000px) and (max-width:1299px){.ix:not(.embed) #trip{--tw:max(540px,min(calc(100vw - 436px),calc((100svh - 351px)*1.515)))}}
+@media(min-width:1000px) and (max-width:1299px) and (max-height:799px){.ix:not(.embed) #trip{--tw:max(540px,min(calc(100vw - 436px),calc((100svh - 252px)*1.515)))}}
+@media(max-width:999px),(orientation:portrait),(max-height:500px){.tbopen,.k2t{display:none!important}}
+@media(max-width:999px){
+  .ix .tp-head{flex-wrap:wrap}
+  .ix #tripList,.sys #tripList{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;overflow:visible}
+  #tripList small{display:none}
+  .ix #trip>.cap{margin:0 0 14px!important;font-size:16px;line-height:1.45;color:#A3ACA5}
+  .tripgrid{grid-template-columns:1fr!important;gap:14px}
+  .tripside #tripPf{flex:none;aspect-ratio:700/371;min-height:0}
+  #tbFit{max-width:none}
+}
+@media(min-width:700px) and (max-width:999px){
+  .tripside{display:grid!important;grid-template-columns:1fr 1fr;gap:14px}
+  .tripside .stage:first-child{flex:none}
+}
+
+/* tablet: every label at least 12 px on the glass */
+.ttop{font-size:var(--t)}
+.ttag{font-size:var(--t);letter-spacing:.06em;padding:6px 14px}
+.trows small,.tcmp small{font-size:var(--t);letter-spacing:.05em}.trows b{font-size:19px}
+.tt{padding:11px 8px 11px 11px}.tt span,.tt b small{font-size:var(--t)}.tt b{white-space:nowrap}
+.tedge{font-size:var(--t);letter-spacing:.06em;color:#8F9891}
+.tsteps span,.tsteps b{font-size:var(--t);color:#8F9891}.tsteps .on b{font-size:max(17px,var(--t))}
+.tcmp b{font-size:28px}.tnote{font-size:17px;font-style:normal}
+.tbig small{font-size:18px;font-weight:400;color:#A9B1AA}
+.tchk button{font-size:19px;line-height:1.25}
+.tb{font-size:23px}
+.tb:hover{border-color:#55625B}.tb.pri:hover{background:#fff}
+.tb.done{border-color:var(--sun);color:var(--sun)}
+
+/* shore unit beside the tablet: same housing, one message in large type */
+#trSuInner{--p:max(3.07px,calc(var(--u,1)*1px))!important}
+#trScr .sb{height:calc(25*var(--p));padding:0 calc(12*var(--p));font-size:calc(12.2*var(--p));letter-spacing:-.02em}
+#trScr .sb{white-space:nowrap}#trScr .sb>span:first-child{font-size:0}#trScr .sb>span:first-child b{font-size:calc(12.2*var(--p))}
+#trScr .sb .sbr{gap:calc(9*var(--p))}
+#trScr .colL{left:calc(12*var(--p));right:calc(12*var(--p));top:calc(35*var(--p));width:auto;height:auto}
+#trScr .colR,#trScr .bar,#trScr .sub,#trScr svg{display:none!important}
+#trScr .sub:last-child{display:block!important;font-size:calc(13.5*var(--p));line-height:1.36;margin-top:calc(6*var(--p))}
+#trScr .tag,#trScr .k{font-size:calc(12.2*var(--p));letter-spacing:.03em}
+#trScr .tag{padding:calc(3*var(--p)) calc(9*var(--p));gap:calc(6*var(--p))}#trScr .tag i{width:calc(6*var(--p));height:calc(6*var(--p))}
+#trScr .msg{letter-spacing:-.01em;font-size:calc(17*var(--p));line-height:1.22;margin-top:calc(8*var(--p))}
+#trScr .mid2{font-size:calc(21*var(--p));margin-top:calc(9*var(--p))!important}
+#trScr .big{font-size:calc(46*var(--p));margin-top:calc(6*var(--p))}
+#trScr .mid2 small,#trScr .big small{font-size:calc(13*var(--p));margin-left:calc(5*var(--p));letter-spacing:0}
+#trSuInner .brand,#trSuInner .ctl small{display:none}
+#trSuInner .btnL{width:142px;height:calc(30*var(--p));border-radius:calc(15*var(--p));font-size:calc(12*var(--p));letter-spacing:-.03em;font-weight:600}
+#trSuInner .ctl{gap:calc(16*var(--p))}
+/* in a narrow column the housing is taller, so every line of its message stays inside the screen */
+.tripside{container-type:inline-size}
+@container (max-width:450px){
+  #trSuFit{aspect-ratio:1060/700!important}#trSuInner,#trSuInner .unit{height:700px}#trSuInner :is(.bezel,.scr,.ctl){height:620px}
+  #trSuInner .bezel{width:765px}#trSuInner .scr{width:745px}#trSuInner .ctl{left:812px;width:238px}#trSuInner .btnL{width:calc(54*var(--p))}
+}
+
+/* phones: the same tablet held upright, real type sizes, nothing scaled */
+@media(max-width:699px){
+  html:not(.embed) .wrap{padding-left:16px;padding-right:16px;padding-block:20px 36px}
+  .ix .tp-head{margin-bottom:16px;gap:16px}.ix .tp-head h1{font-size:28px!important;letter-spacing:-.02em}.ix .tp-head p{font-size:16px!important}
+  .ix .tp-actions{width:100%;gap:8px}.ix .tp-actions .tp-link{flex:1;padding:0 10px;font-size:15px!important;min-height:46px}
+  #tripList button{padding:10px 3px 10px 8px!important;grid-template-columns:1fr!important;align-content:start;gap:1px}
+  #tripList button b{font-size:clamp(12.4px,3.3vw,14px)!important;line-height:1.2;letter-spacing:-.02em}
+  #trip .stage{border:0;background:none;padding:0;border-radius:0}
+  .tripgrid{gap:28px}.tripside{gap:28px!important}
+  #tbFit{aspect-ratio:auto!important}
+  #tbFit>.inner{position:static;width:auto!important;height:auto!important;transform:none!important;--t:13px}
+  .tablet{position:relative;width:auto;height:auto;border-width:6px;border-radius:34px;padding:22px 8px 10px;box-shadow:inset 0 1px 0 rgba(255,255,255,.08),0 24px 40px -26px #000}
+  .tcam{top:8px}
+  .tscr{position:relative;left:0;top:0;width:auto;height:auto;border-radius:20px;display:flex;flex-direction:column;padding:0 14px 14px}
+  .ttop{position:static;height:44px;padding:0;letter-spacing:-.02em}.ttop .s1{display:none}
+  .tscr .tl,.tscr .tr{position:static;width:auto}
+  .tscr .tl{margin-top:16px}.tscr .tr{margin-top:20px}
+  .tscr h4{font-size:32px;margin-top:12px}.tscr .tl>p{font-size:17px;margin-top:8px}
+  .trows{gap:8px;margin-top:16px}.trows div{padding:10px 12px}.trows b{font-size:16px;line-height:1.25}
+  .tmap{gap:6px}.tt{height:74px;border-width:1.5px;border-radius:12px;padding:8px 4px 8px 8px}.tt b{font-size:clamp(17px,5vw,22px)}.tt b small{font-size:12px}
+  .tscr .tbig{font-size:46px;margin-top:16px}.tbig small{font-size:16px}
+  .tchk button{font-size:16.5px;min-height:58px;padding:8px 14px;gap:12px}
+  .tcmp{gap:14px;padding:14px}.tcmp b{font-size:22px}.tnote{font-size:15px}
+  .tsteps{order:3;position:static;gap:8px;margin-top:20px}.tsteps b{display:none}.tsteps div{row-gap:5px}
+  .tbtns{order:4;position:static;grid-template-columns:auto 1fr;gap:8px;margin-top:16px}
+  .tb{height:58px;font-size:17px;border-radius:17px;padding:0 16px;white-space:nowrap}
+  .ix .sysnext{padding:20px;margin-top:32px}.sysnext b{font-size:20px!important}.sysnext span{font-size:15px!important}
+}
+
+/* ---------- full system page ---------- */
+.sys section.act{margin-top:72px}
+.sys .acthead p{font-size:16.5px}
+.sys .backbar{font-size:13px}.sys .backbar a{font-size:15px}
+.scale span{font-size:12.5px}.lang th{font-size:12.5px}.lang table{font-size:15px}
+.dist span{font-size:15.5px}
+.sys .stage:not(.dash){padding:clamp(12px,2vw,24px)}
+.fsbtn{border-radius:999px}
+.sys .stage .fsbtn{margin:0 0 10px auto}
+.btnL:disabled{opacity:.45;cursor:default}
+.unit::before{pointer-events:none}
+.pill,.pcta,.cbtn,.gbtn{cursor:pointer}
+.cbtn.ok{color:var(--sun);border-color:rgba(226,181,83,.5)}
+.gbtn{color:inherit;text-align:left}
+
+/* monitor */
+.db{--t:max(12.8px,calc(12.3*var(--p)))!important}.who i{font-size:12.4px}
+.crumb{font-size:14px}.abadge,.mt,.tscrub .tl,.ri.av{font-size:var(--t)}
+.cp,.trow{font-size:14.5px}.cbtn,.who small,.wc{font-size:max(13.5px,var(--t))}.who b{font-size:14.5px}
+.leg,.stats small,.pk small,.pk em,.ph2 small{font-size:max(13px,var(--t))}
+.ic{font-size:12.6px}.tsvg{overflow:visible}.tsvg .tt text{font-size:13.4px;fill:#8F9891}.gk{font-size:12px;fill:#A0A9A2}
+.hrs{font-size:var(--t);color:#8F9891}
+#tsPlay{font-size:13px}.ic{font-size:12.4px}
+/* states that stay in the background are still readable */
+.pf.haspop .lab:not(.s-attn):not(.s-fault):not(.s-loc){opacity:.62}.pf.haspop .lab:not(.s-attn):not(.s-fault):not(.s-loc) .lid{fill:#D3D7D0}.abadge.f{color:#F2776C}.popc.f .ph span{color:#F2776C!important}
+.tile.p .w{color:#7F8B84}.mt.f{color:#F2776C}
+#tsRange{height:28px;background:linear-gradient(90deg,var(--sun) 0 var(--p,50%),#2A332E var(--p,50%)) center/100% 4px no-repeat;border-radius:0}
+#tsRange::-webkit-slider-thumb{width:22px;height:22px}#tsRange::-moz-range-thumb{width:18px;height:18px}
+.c-maint{top:282px;width:304px}
+.c-trend{top:478px}
+.c-pr{top:384px;width:278px}
+.pf.photo .lid{font-size:14.5px}.pf.photo .lv{font-size:15.5px}
+.pf.photo .nk{font-size:14.2px;letter-spacing:.05em}.pf.photo .nv{font-size:15px}
+.pf.photo .popc .ph b{font-size:17px}.pf.photo .popc .ph span{font-size:12.6px;letter-spacing:0;padding:3px 9px}
+.pf.photo .popc p{font-size:14px}.pf.photo .popc ul{font-size:13.5px}.pf.photo .popc li{padding-left:19px;margin-top:3px}.pf.photo .popc .pcta{font-size:13.5px;padding:7px 14px;border:0}
+#dbPop{display:none}
+
+/* shore unit and installation: labels follow the size of the device */
+#suInner,#inInner{--t:max(14.5px,calc(12.4*var(--p)))!important}
+:is(#suInner,#inInner) :is(.sb,.k,.tile .id,.tile .w small,.edge,.bar,.pill,.chk span,.btnL,.ctl small,.brand,.tag,.mid2 small){font-size:var(--t)}
+:is(#suInner,#inInner) :is(.k,.edge,.tag,.ctl small,.brand,.btnL){letter-spacing:.04em}
+:is(#suInner,#inInner) .chk{font-size:max(17px,calc(1.05*var(--t)))}:is(#suInner,#inInner) .chk i{font-size:max(14px,var(--t))}
+:is(#suInner,#inInner) .sub{font-size:max(16.5px,var(--t))}
+:is(#suInner,#inInner) .colL svg text{font-size:var(--t)}
+:is(#suInner,#inInner) .colL svg{overflow:visible}
+:is(#suInner,#inInner) .ctl small{color:#A0A9A2}:is(#suInner,#inInner) .brand{color:#8C968E}
+.bar>span:first-child{white-space:pre-wrap}
+.pill{padding:8px 16px}.pill:hover{border-color:#6B7770}
+
+/* narrow windows: the monitor becomes a page of cards, nothing scaled */
+@media(max-width:1199px){
+  #dbFit{aspect-ratio:auto!important}
+  #dbInner.inner{position:relative;width:auto!important;height:auto!important;transform:none!important;--p:1px;--t:13px!important}
+  .win{position:relative;inset:auto;margin:14px;padding:18px;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:14px}
+  .rail{display:none}
+  .pf.photo .lid{font-size:16px}.pf.photo .lv{font-size:16.5px;letter-spacing:-.04em}.pf.photo .nk{font-size:15.2px;letter-spacing:.02em}.pf.photo .nv{font-size:16px}
+  .dbh{position:static;grid-column:span 3}.tscrub{position:static;width:auto;grid-column:span 3;align-self:center}
+  .twin{position:relative;left:auto;top:auto;width:auto;height:auto;aspect-ratio:860/422;grid-column:1/-1}
+  .card{position:static;width:auto!important;height:auto!important;inset:auto}
+  .c-maint,.c-trend,.c-pr,.c-prod{grid-column:span 3}
+  .c-pr .gsvg{max-width:280px;margin-inline:auto}
+  .c-prod{flex-direction:column;gap:14px}.pl{flex-flow:row wrap;gap:14px 28px;min-width:0}
+  .pr svg{height:auto;max-height:150px}
+  .dbbtns{position:static;flex-direction:row;grid-column:1/-1}.dbbtns .gbtn{min-height:44px;font-size:14.5px}
+  #pfStage .popfo,#pfStage .lead{display:none!important}
+  #dbPop:not([hidden]){display:block;grid-column:1/-1;border-radius:16px;box-shadow:none}
+  #dbPop .ph{justify-content:flex-start}#dbPop svg{max-width:360px}
+  #dbPop .ph b{font-size:19px}#dbPop .ph span{font-size:13px}#dbPop p{font-size:15.5px}#dbPop ul{font-size:15px}#dbPop .pcta{border:0;font-size:14.5px;padding:10px 18px}
+  .sys .stage.dash .fsbtn{display:none}
+  .pf.haspop .lab:not(.s-attn):not(.s-fault):not(.s-loc){opacity:1}
+}
+@media(max-width:699px){
+  .sys .fsbtn{display:none}
+  .sys section.act{margin-top:56px}
+  .sys .acthead h2{font-size:27px!important}.sys .acthead p,.sys .hero p{font-size:16px!important}
+  .chip,.chips button{font-size:14.5px!important;min-height:42px;padding:0 15px}
+  .cap{font-size:15px!important}.dist b{font-size:18px}.dist p,.dist span{font-size:15px}
+  .lang td:nth-child(3),.lang td:nth-child(4){font-size:15px!important}
+  .foot{font-size:13.5px}.eyebrow{font-size:12px!important}
+  #pfList b,#suList b,#inList b{font-size:14.5px!important}#pfList button,#suList button,#inList button{min-height:44px;align-items:center}
+  .sys .stage{padding:0!important;border:0;background:none}
+  .win{margin:0;padding:14px;gap:12px;border-radius:20px;grid-template-columns:minmax(0,1fr)}
+  .win>*{grid-column:1/-1!important}
+  .db{border-radius:20px}.dbbg{display:none}
+  .twin{aspect-ratio:700/371;margin:0 -14px}
+  .dbbtns .gbtn{flex:1;justify-content:center}
+  /* shore unit held upright: screen on top, dial and button under it */
+  #suFit,#inFit{aspect-ratio:auto!important}
+  #suFit>.inner,#inFit>.inner{position:static;width:auto!important;height:auto!important;transform:none!important;--p:1px;--t:13px!important}
+  :is(#suInner,#inInner) .unit{position:relative;width:auto;height:auto;border-radius:28px;padding:32px 10px 16px}
+  :is(#suInner,#inInner) .unit::before{inset:6px;border-radius:23px}
+  :is(#suInner,#inInner) .led{left:20px;top:13px}:is(#suInner,#inInner) .brand{right:20px;top:8px}
+  :is(#suInner,#inInner) .bezel{position:relative;left:auto;top:auto;width:auto;height:auto;border-radius:18px;padding:0}
+  :is(#suInner,#inInner) .scr{position:relative;left:auto;width:auto;height:auto;border-radius:18px;padding:0 14px 14px}
+  :is(#suInner,#inInner) .sb{position:static;height:auto;min-height:44px;padding:11px 0 9px;flex-wrap:wrap;gap:4px 12px;letter-spacing:-.02em}
+  :is(#suInner,#inInner) :is(.colL,.colR){position:static;width:auto;height:auto;margin-top:16px}
+  :is(#suInner,#inInner) .big{font-size:64px!important}:is(#suInner,#inInner) .msg{font-size:24px}
+  :is(#suInner,#inInner) .colL svg{width:100%;height:auto}
+  :is(#suInner,#inInner) .tile{height:78px;padding:8px}:is(#suInner,#inInner) .tile .w{font-size:18px}:is(#suInner,#inInner) .tile .fill{left:8px;right:8px;bottom:8px}:is(#suInner,#inInner) .tile .w small{font-size:12px!important}
+  :is(#suInner,#inInner) .bar{position:static;height:auto;padding:14px 0 0;margin-top:18px;flex-wrap:wrap;gap:10px}
+  :is(#suInner,#inInner) .bar .act{width:100%}:is(#suInner,#inInner) .pill{flex:1;min-height:46px;font-size:15px!important}
+  :is(#suInner,#inInner) .ctl{position:relative;left:auto;top:auto;z-index:1;width:auto;height:auto;flex-direction:row;gap:22px;padding-top:16px}
+  :is(#suInner,#inInner) .ctl small{display:none}
+  :is(#suInner,#inInner) .dial{width:78px;height:78px}:is(#suInner,#inInner) .dial::after{inset:11px}:is(#suInner,#inInner) .dial i{top:14px;height:12px;transform-origin:2px 25px}
+  :is(#suInner,#inInner) .btnL{width:120px;height:50px;border-radius:25px;font-size:14px}
+  .tsvg .tt text{font-size:15.8px}:is(#suInner,#inInner) .colL svg text{font-size:18.5px!important}
+  .wf{display:none!important}#suWf,#inWf{display:none}
+  .pfwrap svg{border-radius:12px}
+  /* labels on the picture: only the module number, large enough to read */
+  #suPf .node,#inPf .node,#suPf .wire,#inPf .wire,#suPf>svg>.stem,#inPf>svg>.stem{display:none}
+  .pf.photo .lab{transform:translate(35px,60px)}.pf.photo .lab .stem,.pf.photo .lab .anchor,.pf.photo .lab rect,.pf.photo .lab .lv,.pf.photo .lab .pin{display:none!important}
+  .pf.photo .lab .lid{font-size:32px;font-weight:600;text-anchor:middle;fill:#ECE8DA;stroke:#0B0F0D;stroke-width:7px;paint-order:stroke;stroke-linejoin:round}
+  .pf.photo .lab.s-attn .lid{fill:var(--amber)}.pf.photo .lab.s-fault .lid{fill:var(--red)}
+}
+</style>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><filter id="blur" x="-20%" y="-200%" width="140%" height="500%"><feGaussianBlur stdDeviation="8"/></filter></defs></svg>
 
@@ -603,11 +866,12 @@ html.fs-open,html.fs-open body{overflow:hidden}
    <div class="tscrub"><button id="tsPlay" aria-label="Play the day">▶</button><span class="tl">06:00</span><input type="range" id="tsRange" min="6" max="21.5" step="0.05" value="13.7" aria-label="Time of day"><span class="tl">21:30</span><span id="tsTime">13:42</span></div>
    <div class="kpi"><span class="sunI"></span><div><b id="dbToday">11.80 kWh</b><small>Solar production · <span id="dbClock">13:42</span></small></div></div>
    <div class="twin" id="pfStage"></div>
+   <section id="dbPop" hidden></section>
    <section class="card c-maint" id="dbMaint"></section>
    <section class="card c-trend" id="dbTrend"></section>
    <section class="card c-pr" id="dbPr"></section>
    <section class="card c-prod" id="dbProd"></section>
-   <div class="dbbtns"><span class="gbtn" id="dbLoc" role="button" tabindex="0"><i class="gl"></i>Locate</span><span class="gbtn" id="dbWind" role="button" tabindex="0"><i class="gl w"></i>Simulate wind</span></div>
+   <div class="dbbtns"><button type="button" class="gbtn" id="dbLoc"><i class="gl"></i>Locate</button><button type="button" class="gbtn" id="dbWind"><i class="gl w"></i>Simulate wind</button></div>
   </div>
  </div></div>
       <div class="cap"><span><b id="pfT"></b> · <span id="pfD"></span></span><span><span id="pfS"></span> · <span class="hint">Tap a module, drag the time, try Locate and Simulate wind</span></span></div></div>
@@ -659,9 +923,9 @@ html.fs-open,html.fs-open body{overflow:hidden}
 
 <!-- ACT 4 -->
 <div class="tp-head"><div><span class="eyebrow">SOLA · Floating solar · Tablet prototype</span><h1>One trip out, in four moments</h1>
-<p>A caretaker takes a rugged tablet out by boat to clean one module. Tap the light button on the tablet to move on, or play the whole trip. The water and the shore unit follow along.</p></div>
+<p>A caretaker goes out by boat to clean one module. Tap the light button on the tablet to move on, or play the whole trip.</p></div>
 <div class="tp-actions"><button class="tp-link" id="tpPlay" type="button">▶ Play the trip</button><a class="tp-link" href="system.html">See the full system →</a></div></div>
-<button class="tp-rot" id="tpFull" type="button">⤢ Open the tablet full screen</button><section class="act" id="trip">
+<section class="act" id="trip">
   <div class="acthead">
     <div><span class="eyebrow">04 · On the deck</span><h2>One trip out, in four moments</h2>
     <p>When someone has to go out by boat, a rugged tablet goes with them. The water, the shore unit and the tablet follow the same task, step by step. Tap the tablet's main button to move on, or play the whole trip.</p></div>
@@ -727,7 +991,7 @@ function platform(opt={}){
     s+=`<g class="lab" data-m="${n}"><line class="stem" x1="${cx}" y1="${cy}" x2="${cx}" y2="${ly+14}"/><circle class="anchor" cx="${cx}" cy="${cy}" r="3"/>
       <g class="pin"><circle cx="${cx+46}" cy="${ly-11}" r="11"/><path d="M${cx+46} ${ly-18} l6 11 h-12z" class="pin-t"/></g>
       <rect x="${cx-46}" y="${ly-14}" width="92" height="28" rx="14"/><text class="lid" x="${cx-35}" y="${ly+4}">M${n}</text><text class="lv" x="${cx+36}" y="${ly+5}" text-anchor="end">—</text></g>`}
-  s+=`<path class="lead" style="display:none"/><foreignObject class="popfo" x="0" y="0" width="250" height="250" style="display:none"><div xmlns="http://www.w3.org/1999/xhtml" class="popc"></div></foreignObject></svg>`;
+  s+=`<path class="lead" style="display:none"/><foreignObject class="popfo" x="0" y="0" width="296" height="280" style="display:none"><div xmlns="http://www.w3.org/1999/xhtml" class="popc"></div></foreignObject></svg>`;
   return {id,html:s};
 }
 function pfImages(svg){try{svg.querySelector('.img-hero').setAttribute('href',document.querySelector('.hero img').src)}catch(e){}try{svg.querySelector('.img-frame').setAttribute('href',document.getElementById('frameSrc').src)}catch(e){}}
@@ -755,27 +1019,28 @@ function setPf(svg,states,night,hidden,opt={}){
   const fo=svg.querySelector('.popfo'),pc=fo.firstElementChild,ld=svg.querySelector('.lead');
   if(opt.pop){const p=opt.pop,lab=svg.querySelector(`.lab[data-m="${p.m}"] rect`);
     const x=+lab.getAttribute('x'),y=+lab.getAttribute('y')-(+lab.parentNode.dataset.lift||0);let px,py;
-    const lf=+(lab.parentNode.dataset.lift||0);px=x+(lf?150:120);py=y-72;if(px+250>VBX[0]+VBX[2])px=x-270;if(py<VBX[1])py=VBX[1];if(py+215>VBX[1]+VBX[3])py=VBX[1]+VBX[3]-215;
-    svg.classList.add('haspop');ld.setAttribute('d',px>x?`M${x+92} ${y+14} L${px} ${py+40}`:`M${x} ${y+14} L${px+250} ${py+40}`);ld.style.display='';ld.setAttribute('class','lead '+(p.tone||''));
+    const lf=+(lab.parentNode.dataset.lift||0);px=x+(lf?150:120);py=y-72;if(px+296>VBX[0]+VBX[2])px=x-316;if(py<VBX[1])py=VBX[1];if(py+245>VBX[1]+VBX[3])py=VBX[1]+VBX[3]-245;
+    svg.classList.add('haspop');ld.setAttribute('d',px>x?`M${x+92} ${y+14} L${px} ${py+40}`:`M${x} ${y+14} L${px+296} ${py+40}`);ld.style.display='';ld.setAttribute('class','lead '+(p.tone||''));
     fo.setAttribute('x',px);fo.setAttribute('y',py);fo.style.display='';
     pc.className='popc '+(p.tone||'');
-    pc.innerHTML=`<div class="ph"><b>${p.title}</b><span>${p.tag||''}</span></div><p>${p.body}</p>${p.list?`<ul>${p.list.map(l=>`<li>${l}</li>`).join('')}</ul>`:''}${p.cta?`<span class="pcta">${p.cta}</span>`:''}`;
+    pc.innerHTML=`<div class="ph"><b>${p.title}</b><span>${p.tag||''}</span></div><p>${p.body}</p>${p.list?`<ul>${p.list.map(l=>`<li>${l}</li>`).join('')}</ul>`:''}${p.cta?`<button type="button" class="pcta">${p.cta}</button>`:''}`;
   }else{fo.style.display='none';ld.style.display='none';svg.classList.remove('haspop')}
+  const pq=document.getElementById('dbPop');if(pq&&svg.closest('#pfStage')){pq.hidden=!opt.pop;pq.className='popc card '+(opt.pop&&opt.pop.tone||'');pq.innerHTML=opt.pop?pc.innerHTML:''}
 }
 
 /* ---------- ACT 1: platform monitor ---------- */
 const PF=[
  {t:'All producing',d:'Daytime, eight modules within 5% of each other',dot:'#2A332E',st:{},say:'Lights dark. Nothing to do.',fix6:true,pr:[86,85],trend:'ok',
-  maint:`<div class="ch"><b>Maintenance</b><span class="mt">0 open</span></div><p class="cp">No open tasks. Next routine check of the glass and anchor lines is in 6 days.</p><span class="cbtn">+ Create task</span>`},
+  maint:`<div class="ch"><b>Maintenance</b><span class="mt">0 open</span></div><p class="cp">No open tasks. Next routine check of the glass and anchor lines is in 6 days.</p><button type="button" class="cbtn">+ Create task</button>`},
  {t:'Needs cleaning',d:'M6 has made 31% less than its neighbors for three days',dot:C.amber,st:{6:'attn'},say:'Amber breathe on M6',pr:[86,78],trend:'attn',
   pop:{m:6,tone:'a',title:'Panel underperforming',tag:'Action needed',body:'231 W, 31% below its neighbors for three days.',list:['Clean the glass from the open-water side','Look for leaves or droppings'],cta:'Locate M6'},
-  maint:`<div class="ch"><b>Assign task</b><span class="mt a">Suggested</span></div><span class="cbtn sel">+ Create cleaning task</span><div class="who"><i>MK</i><div><b>Mehmet K.</b><small>Caretaker, nearest to the site. Can clean M6 from the boat this afternoon.</small></div></div>`},
+  maint:`<div class="ch"><b>Assign task</b><span class="mt a">Suggested</span></div><button type="button" class="cbtn sel">+ Create cleaning task</button><div class="who"><i>MK</i><div><b>Mehmet K.</b><small>Caretaker, nearest to the site. Can clean M6 from the boat this afternoon.</small></div></div>`},
  {t:'Not reporting',d:'M3 stopped sending data at 11:20',dot:C.red,st:{3:'fault'},say:'Red double blink on M3',pr:[66,85],trend:'fault',
   pop:{m:3,tone:'f',title:'Module not reporting',tag:'Since 11:20',body:'No data from M3. Its neighbors can light up to show the gap.',list:['Check the module cable at the main cable','Look for a loose connector under the back row'],cta:'Locate neighbors'},
-  maint:`<div class="ch"><b>Assign task</b><span class="mt f">Urgent</span></div><span class="cbtn sel">+ Create repair task</span><div class="who"><i>MK</i><div><b>Mehmet K.</b><small>About 25 minutes away. The task includes where the M3 connector sits.</small></div></div>`},
+  maint:`<div class="ch"><b>Assign task</b><span class="mt f">Urgent</span></div><button type="button" class="cbtn sel">+ Create repair task</button><div class="who"><i>MK</i><div><b>Mehmet K.</b><small>About 25 minutes away. The task includes where the M3 connector sits.</small></div></div>`},
  {t:'Located',d:'Someone pressed Locate on the shore unit for M6',dot:C.pair,st:{6:'loc'},say:'White pulse, three times',pr:[86,78],trend:'attn',
   pop:{m:6,tone:'w',title:'Locating M6',tag:'3 pulses',body:'Look for the white pulse on the bracket lips, front row, second from the bank.'},
-  maint:`<div class="ch"><b>Assign task</b><span class="mt w">In progress</span></div><div class="who"><i>MK</i><div><b>Mehmet K.</b><small>On the water. M6 is pulsing so he can find it from the boat.</small></div></div><span class="cbtn">Mark as cleaned</span>`},
+  maint:`<div class="ch"><b>Assign task</b><span class="mt w">In progress</span></div><div class="who"><i>MK</i><div><b>Mehmet K.</b><small>On the water. M6 is pulsing so he can find it from the boat.</small></div></div><button type="button" class="cbtn">Mark as cleaned</button>`},
  {t:'Night marker',d:'After sunset the four corners mark the platform outline',dot:'#F4F1E6',st:{1:'nav',4:'nav',5:'nav',8:'nav'},say:'Corners steady white, low',night:true,pr:[86,85],trend:'night',
   maint:`<div class="ch"><b>Maintenance</b><span class="mt">0 open</span></div><p class="cp">Nothing scheduled tonight. The corner marker lights stay on until sunrise.</p>`},
 ];
@@ -898,7 +1163,7 @@ $('#pfData').onclick=e=>{pfData=!pfData;e.currentTarget.setAttribute('aria-press
 $('#dbLoc').onclick=()=>{const m=PF[pfI];locate(selMod||(m.pop?m.pop.m:6))};
 $('#dbWind').onclick=()=>{wind=!wind;windChk=[true,true,false,false];selMod=null;renderPf()};
 $('#dbMaint').addEventListener('click',e=>{const b=e.target.closest('.wc');if(b){windChk[+b.dataset.i]=!windChk[+b.dataset.i];renderPf();return}
-  const c=e.target.closest('.cbtn');if(c&&/cleaned/i.test(c.textContent)){cleaned6=true;locating=null;renderPf()}});
+  const c=e.target.closest('.cbtn');if(c&&/cleaned/i.test(c.textContent)){cleaned6=true;locating=null;renderPf()}else if(c&&!c.classList.contains('ok')){c.classList.add('ok');c.textContent='Task created ✓'}});
 $('#tsRange').addEventListener('input',e=>{stopPlay();T=+e.target.value;renderPf()});
 $('#tsPlay').onclick=()=>{if(playT){stopPlay();return}if(T>=21.4)T=6;$('#tsPlay').classList.add('on');$('#tsPlay').textContent='❚❚';
   playT=setInterval(()=>{T=Math.min(21.5,T+0.1);renderPf();if(T>=21.5)stopPlay()},90)};
@@ -908,6 +1173,7 @@ pf1el.addEventListener('click',e=>{
   const g=e.target.closest('.mod,.lab');
   if(g){const n=+g.dataset.m;selMod=selMod===n?null:n;locating=null;renderPf()}else if(selMod){selMod=null;renderPf()}
 });
+$('#dbPop').addEventListener('click',e=>{if(e.target.closest('.pcta')){const p=PF[pfI];locate(selMod||(p.pop?p.pop.m:6))}});
 function setLight(b){window.SOLA_BODY=b;$('#lmStrip').setAttribute('aria-pressed',!b);$('#lmBody').setAttribute('aria-pressed',b);renderPf();try{goTrip(trI)}catch(e){}try{goSu(suI)}catch(e){}try{drawIn()}catch(e){}}
 $('#lmStrip').onclick=()=>setLight(false);$('#lmBody').onclick=()=>setLight(true);window.SOLA_BODY=true;
 goPf(0);
@@ -917,7 +1183,7 @@ goPf(0);
 const OUT=[0,334,329,331,336,327,231,333,330]; // W per module, M6 low
 function sb(right){return `<div class="sb"><span><b>SITE 1</b> · 4 × 2 PLATFORM</span><span class="sbr">${right||'<span>☀ CLEAR 24°</span><span><b>13:42</b></span>'}</span></div>`}
 function tiles(f){let h='<div class="map">';for(let n=1;n<=8;n++){const o=f(n);h+=`<div class="tile ${o.c||''}"><span class="id">M${n}</span><span class="w">${o.w}</span>${o.bar!==undefined?`<span class="fill"><b style="width:${o.bar}%"></b></span>`:''}</div>`}return h+'</div><div class="edge"><span>◂ BANK SIDE</span><span>OPEN WATER ▸</span></div>'}
-function bar(left,pills){return `<div class="bar"><span>${left}</span><span class="act">${pills.map(p=>`<span class="pill ${p[1]||''}">${p[0]}</span>`).join('')}</span></div>`}
+function bar(left,pills){return `<div class="bar"><span>${left}</span><span class="act">${pills.map(p=>`<button type="button" class="pill ${p[1]||''}">${p[0]}</button>`).join('')}</span></div>`}
 function wf(){return `<div class="wf"><div style="left:0;top:0;width:800px;height:44px"><span>STATUS</span></div><div style="left:24px;top:62px;width:404px;height:336px"><span>HERO · ONE THING</span></div><div style="left:452px;top:62px;width:324px;height:336px"><span>PLATFORM MAP</span></div><div style="left:0;top:418px;width:800px;height:62px"><span>ACTIONS · DIAL</span></div></div>`}
 function curve(){let p='',pts=[];for(let i=0;i<=60;i++){const t=i/60;const h=6.5+t*(19.5-6.5);if(h>13.7)break;const v=Math.max(0,Math.sin(Math.PI*(h-6.5)/13));pts.push([i*(380/60),110-v*96])}
   p='M'+pts.map(q=>q[0].toFixed(1)+' '+q[1].toFixed(1)).join(' L');const last=pts[pts.length-1];
@@ -948,12 +1214,14 @@ function unit(prefix){return `<div class="unit"><span class="led"></span><span c
 $('#suInner').innerHTML=unit('su');
 const pf2=platform();$('#suPf').innerHTML=pf2.html;const pf2el=document.getElementById(pf2.id);pfImages(pf2el);
 let suI=0,suNight=false,suWf=false,suTurn=0;
-function goSu(i){suI=i;const m=SU[i];suNight=!!m.night;$('#suNight').setAttribute('aria-pressed',suNight);
+const cds={};function pulseLeft(key,q,n,end){clearInterval(cds[key]);if(!n)return;const put=()=>q.forEach(c=>{const e=[...document.querySelectorAll(c)].find(x=>/pulse left/.test(x.textContent));if(e)e.firstChild.nodeValue='00:0'+n});put();cds[key]=setInterval(()=>{n--;put();if(n<=0){clearInterval(cds[key]);end()}},1000)}
+function goSu(i){suI=i;pulseLeft('su',['#suScr .mid2'],i===3?4:0,()=>setPf(pf2el,{6:'attn'},suNight,[],{}));const m=SU[i];suNight=!!m.night;$('#suNight').setAttribute('aria-pressed',suNight);
   $('#suScr').innerHTML=m.html()+wf();$('#suInner').classList.toggle('night',false);
   $('#suInner').classList.toggle('showwf',suWf);
   setPf(pf2el,m.pf,suNight,[],{fix6:i<2});mark($('#suList'),i);$('#suT').textContent=m.t;$('#suD').textContent=m.d;$('#suLink').textContent=m.link;
   $('#suDial i').style.transform=`rotate(${(suTurn+=40)}deg)`}
 list($('#suList'),SU,goSu);
+$('#suScr').addEventListener('click',e=>{const p=e.target.closest('.pill');if(!p)return;const g={Week:1,Water:1,Now:0,'Locate M6':3,'Mark cleaned':0,Done:2,'Locate neighbors':4,Fixed:0,'Remind me at 16:00':0}[p.textContent];if(g!=null)goSu(g)});
 $('#suNext').onclick=()=>goSu((suI+1)%SU.length);
 $('#suDial').onclick=()=>goSu((suI+1)%SU.length);
 $('#suLoc').onclick=()=>{goSu(suI===4||suI===5?suI:3)};
@@ -984,7 +1252,7 @@ const IN=[
 $('#inInner').innerHTML=unit('in');
 const pf3=platform();$('#inPf').innerHTML=pf3.html;const pf3el=document.getElementById(pf3.id);pfImages(pf3el);
 let inI=0,inWf=false,inTurn=0;
-function drawIn(){const m=IN[inI];$('#inScr').innerHTML=m.html()+wf();const o=typeof m.o==='function'?m.o():{...(m.o||{})};if(inI===4)o.total='Anchor lines · '+moored.filter(Boolean).length+' of 4';setPf(pf3el,m.st(),false,m.hide,o);
+function drawIn(){const m=IN[inI];$('#inLoc').disabled=inI<2;$('#inScr').innerHTML=m.html()+wf();const o=typeof m.o==='function'?m.o():{...(m.o||{})};if(inI===4)o.total='Anchor lines · '+moored.filter(Boolean).length+' of 4';setPf(pf3el,m.st(),false,m.hide,o);
   pf3el.classList.toggle('clickable',!!m.interactive);$('#inHint').textContent=m.interactive?(paired.length<8?'Tap a module to press its lip':'All paired'):'';}
 function goIn(i){inI=i;mark($('#inList'),i);$('#inT').textContent=IN[i].t;$('#inD').textContent=IN[i].d;$('#inDial i').style.transform=`rotate(${(inTurn+=40)}deg)`;drawIn()}
 list($('#inList'),IN,goIn);
@@ -994,20 +1262,21 @@ function advance(){const m=IN[inI];
   if(inI===5){paired=[];moored=[true,false,false,false];goIn(0);return}
   goIn(inI+1)}
 $('#inNext').onclick=advance;$('#inDial').onclick=advance;
-$('#inLoc').onclick=()=>{};
+$('#inScr').addEventListener('click',e=>{if(e.target.closest('.pill'))advance()});
+$('#inLoc').onclick=()=>{const o=typeof IN[inI].o==='function'?IN[inI].o():{...IN[inI].o};setPf(pf3el,{1:'loc',2:'loc',3:'loc',4:'loc',5:'loc',6:'loc',7:'loc',8:'loc'},false,[],o);setTimeout(drawIn,2800)};
 pf3el.addEventListener('click',e=>{if(inI!==3)return;const g=e.target.closest('.mod,.lab');if(!g)return;const n=+g.dataset.m;if(!paired.includes(n)){paired.push(n);drawIn()}});
 $('#inWf').onclick=e=>{inWf=!inWf;e.currentTarget.setAttribute('aria-pressed',inWf);$('#inInner').classList.toggle('showwf',inWf)};
 goIn(0);
 
 /* ---------- ACT 4: one trip out (tablet) ---------- */
 function tabTiles(hl,tone,vals){let h='<div class="tmap">';for(let n=1;n<=8;n++){const v=vals?vals(n):OUT[n===6?5:n];h+=`<div class="tt${n===hl?' '+tone:''}"><span>M${n}</span><b>${v}<small> W</small></b></div>`}return h+'</div><div class="tedge"><span>◂ BANK</span><span>OPEN WATER ▸</span></div>'}
-function tabTop(right){return `<div class="ttop"><span><b>SOLA</b> · Site 1 · Task 14</span><span>${right}</span></div>`}
+function tabTop(right){return `<div class="ttop"><span><b>SOLA</b> · <span class="s1">Site 1 · </span>Task 14</span><span>${right}</span></div>`}
 const TRIP=[
  {t:'On the bank',d:'The shore unit flags M6 and the task lands on the tablet.',water:{6:'attn'},su:()=>SU[2].html(),
   tab:()=>tabTop('13:44 · ☀ · 92%')+`<div class="tl"><span class="ttag a"><i></i>New task</span><h4>Clean M6</h4><p>31% below its neighbors for 3 days. About 2.1 kWh lost per day.</p>
    <div class="trows"><div><small>Sent by</small><b>Shore unit · 13:42</b></div><div><small>By boat</small><b>2 min from the jetty</b></div></div></div>
-   <div class="tr">${tabTiles(6,'a',n=>n===6?231:OUT[n===6?5:n])}</div><div class="tbtns"><button class="tb">Later</button><button class="tb pri" data-next>Start trip</button></div>`},
- {t:'Locate',d:'From the boat, Locate makes M6 pulse white on the water.',water:{6:'loc'},su:()=>SU[3].html(),
+   <div class="tr">${tabTiles(6,'a',n=>n===6?231:OUT[n===6?5:n])}</div><div class="tbtns"><button class="tb" data-say="Kept for later ✓">Later</button><button class="tb pri" data-next>Start trip</button></div>`},
+ {t:'Locate',d:'From the boat, Locate makes M6 pulse white on the water.',water:{6:'loc'},su:()=>SU[3].html().replace('00:04','00:03'),
   tab:()=>tabTop('13:49 · ☀ · 90%')+`<div class="tl"><span class="ttag w"><i></i>Locating</span><h4>Look for the white pulse</h4><p>Front row, second from the bank. Three pulses, then back to amber.</p><div class="tbig">00:03<small>pulse left</small></div></div>
    <div class="tr">${tabTiles(6,'w',n=>n===6?231:OUT[n===6?5:n])}</div><div class="tbtns"><button class="tb" data-again>Pulse again</button><button class="tb pri" data-next>I can see it</button></div>`},
  {t:'On the deck',d:'At the module, the tablet says what to check. The unit stays quiet.',water:{6:'attn'},
@@ -1015,68 +1284,55 @@ const TRIP=[
   tab:()=>tabTop('13:56 · ☀ · 88%')+`<div class="tl"><span class="ttag a"><i></i>At M6</span><h4>Check and clean</h4>
    <div class="tchk"><button class="on"><i>✓</i>Glass wiped from the open-water side</button><button class="on"><i>✓</i>No leaves or droppings left</button><button><i></i>Module cable secure at the main cable</button></div></div>
    <div class="tr"><div class="tcmp"><div><small>M6 now</small><b class="a">231 W</b><span style="width:70%"></span></div><div><small>Neighbors</small><b>331 W</b><span style="width:100%"></span></div></div><p class="tnote">Last cleaned 23 days ago.</p></div>
-   <div class="tbtns"><button class="tb">Add photo</button><button class="tb pri" data-next>Mark as cleaned</button></div>`},
+   <div class="tbtns"><button class="tb" data-say="1 photo ✓">Add photo</button><button class="tb pri" data-next>Mark as cleaned</button></div>`},
  {t:'Cleaned',d:'Output comes back, the light on the bracket goes dark, the task closes.',water:{},su:()=>SU[0].html(),
   tab:()=>tabTop('14:06 · ☀ · 86%')+`<div class="tl"><span class="ttag g"><i></i>Done</span><h4>M6 is back to 327 W</h4><p>The light on its bracket goes dark. Task closed at 14:06.</p><div class="tbig g">+2.1<small>kWh a day recovered</small></div></div>
-   <div class="tr">${tabTiles(0,'',n=>OUT[n===6?5:n])}</div><div class="tbtns"><button class="tb" data-restart>Run again</button><button class="tb pri" data-restart>Back to shore</button></div>`},
+   <div class="tr">${tabTiles(0,'',n=>OUT[n===6?5:n])}</div><div class="tbtns"><button class="tb" data-back>Undo</button><button class="tb pri" data-restart>Back to shore</button></div>`},
 ];
 $('#tbInner').innerHTML=`<div class="tablet"><span class="bump b1"></span><span class="bump b2"></span><span class="bump b3"></span><span class="bump b4"></span><div class="tscr" id="tbScr"></div><span class="tcam"></span></div>`;
 $('#trSuInner').innerHTML=unit('tr');
 const pf4=platform();$('#tripPf').innerHTML=pf4.html;const pf4el=document.getElementById(pf4.id);pfImages(pf4el);
-pf4el.setAttribute('viewBox','170 70 700 371');
+pf4el.setAttribute('viewBox','170 70 700 371');pf4el.setAttribute('preserveAspectRatio','xMidYMid slice');
 let trI=0,trPlay=null;
-function goTrip(i){trI=i;const s=TRIP[i];
+function goTrip(i){trI=i;const s=TRIP[i];setTimeout(()=>{if(trI===i)pulseLeft('tr',['#tbScr .tbig','#trScr .mid2'],i===1?3:0,()=>setPf(pf4el,{6:'attn'},false,[],{labels:false}))});
   $('#tbScr').innerHTML=s.tab()+`<div class="tsteps">${TRIP.map((x,j)=>`<div class="${j<i?'done':j===i?'on':''}"><i></i><span>${String(j+1).padStart(2,'0')}</span><b>${x.t}</b></div>`).join('')}</div>`;$('#trScr').innerHTML=s.su();
   const tm=['13:44','13:49','13:56','14:06'][i];$('#trScr').querySelectorAll('.sbr b').forEach(b=>{if(/^\d\d:\d\d$/.test(b.textContent))b.textContent=tm});  // shore unit clock follows the trip
   setPf(pf4el,s.water,false,[],{labels:false,fix6:i===3});
   mark($('#tripList'),i);$('#trT').textContent=s.t;$('#trD').textContent=s.d;
   $('#trBar').style.width=((i+1)/TRIP.length*100)+'%';}
-function stopTrip(){if(trPlay){clearInterval(trPlay);trPlay=null}$('#trPlay').textContent='▶ Play the trip';$('#trPlay').setAttribute('aria-pressed','false')}
+function playUi(on){['#trPlay','#tpPlay'].forEach(q=>{const b=$(q);if(b){b.textContent=on?'❚❚ Pause':'▶ Play the trip';b.setAttribute('aria-pressed',on)}})}
+function stopTrip(){if(trPlay){clearInterval(trPlay);trPlay=null}playUi(false)}
 list($('#tripList'),TRIP,i=>{stopTrip();goTrip(i)});
 $('#tbScr').addEventListener('click',e=>{
   if(e.target.closest('[data-next]')){stopTrip();goTrip(Math.min(TRIP.length-1,trI+1))}
   else if(e.target.closest('[data-restart]')){stopTrip();goTrip(0)}
   else if(e.target.closest('[data-again]')){stopTrip();goTrip(1)}
+  else if(e.target.closest('[data-back]')){stopTrip();goTrip(2)}
+  else if(e.target.closest('[data-say]')){stopTrip();const b=e.target.closest('[data-say]'),t=b.textContent;b.textContent=b.dataset.say;b.dataset.say=t;b.classList.toggle('done')}
   else{const c=e.target.closest('.tchk button');if(c){c.classList.toggle('on');c.firstChild.textContent=c.classList.contains('on')?'✓':''}}
 });
 $('#trDial').onclick=()=>{stopTrip();goTrip((trI+1)%TRIP.length)};
 $('#trLoc').onclick=()=>{stopTrip();goTrip(1)};
-$('#trPlay').onclick=()=>{if(trPlay){stopTrip();return}$('#trPlay').textContent='❚❚ Pause';$('#trPlay').setAttribute('aria-pressed','true');goTrip(0);
+$('#trPlay').onclick=()=>{if(trPlay){stopTrip();return}playUi(true);goTrip(0);
   trPlay=setInterval(()=>{if(trI>=TRIP.length-1){stopTrip();return}goTrip(trI+1)},3600)};
 goTrip(0);
 
+if($('#tpPlay'))$('#tpPlay').onclick=()=>$('#trPlay').click();
 /* ---------- full screen tablet ---------- */
 const fsBox=document.createElement('div');fsBox.className='fsv';fsBox.innerHTML='<div class="fsrot"><div class="fsslot"></div></div><button class="fsx" type="button" aria-label="Close full screen">✕ Close</button>';document.body.appendChild(fsBox);
 const tbHome=$('#tbFit').parentNode, tbNext=$('#tbFit').nextSibling;
 function layoutFs(){const vw=innerWidth,vh=innerHeight,rot=vh>vw,W=rot?vh:vw,H=rot?vw:vh;const r=fsBox.querySelector('.fsrot');
   r.style.width=W+'px';r.style.height=H+'px';r.style.transform=rot?`translate(${vw}px,0) rotate(90deg)`:'none';
-  const tw=Math.min(W-24,(H-24)*1000/660);$('#tbFit').style.width=tw+'px';fit()}
+  const tw=Math.min(W-40,(H-108)*1000/660);$('#tbFit').style.width=tw+'px';fit()}
 function openFs(){fsBox.querySelector('.fsslot').appendChild($('#tbFit'));fsBox.classList.add('on');document.documentElement.classList.add('fs-open');layoutFs()}
 function closeFs(){tbHome.insertBefore($('#tbFit'),tbNext);$('#tbFit').style.width='';fsBox.classList.remove('on');document.documentElement.classList.remove('fs-open');fit()}
 $('#tbOpen').onclick=openFs;
-/* ---------- turn-your-phone prompt ---------- */
-const isPhone=()=>Math.min(innerWidth,innerHeight)<600&&(matchMedia('(pointer:coarse)').matches||'ontouchstart' in window);
-const rotv=document.createElement('div');rotv.className='rotv';rotv.setAttribute('role','dialog');rotv.setAttribute('aria-label','Turn your phone sideways');
-rotv.innerHTML=`<div class="rotbox"><div class="rotanim" aria-hidden="true"><div class="rotph"><div class="rotscr"><i></i><i></i><i></i><i></i><b></b></div></div><svg class="rotarr" viewBox="0 0 120 120"><path d="M30 24 A44 44 0 0 1 100 46"/><path d="M92 34 L101 47 L86 50"/></svg></div>
-<span class="eyebrow">SOLA · Tablet prototype</span><h2>Turn your phone sideways</h2><p>The tablet opens full screen, at the size it is meant to be read. Every button on it works.</p>
-<button type="button" class="rotup">Continue upright</button></div>`;
-document.body.appendChild(rotv);
-let rotDismissed=false,autoFs=false,rotT=null;
-function rotCheck(){if(!isPhone()){rotv.classList.remove('on');return}
-  const land=innerWidth>innerHeight;
-  if(land){rotv.classList.remove('on');if(!fsBox.classList.contains('on')){openFs();autoFs=true}}
-  else{if(autoFs){closeFs();autoFs=false}if(!rotDismissed)rotv.classList.add('on')}}
-rotv.querySelector('.rotup').onclick=()=>{rotDismissed=true;rotv.classList.remove('on')};
-$('#tpFull').onclick=()=>{if(isPhone()&&innerHeight>innerWidth){rotDismissed=false;rotv.classList.add('on')}else openFs()};
-fsBox.querySelector('.fsx').onclick=()=>{autoFs=false;closeFs()};
-addEventListener('resize',()=>{clearTimeout(rotT);rotT=setTimeout(rotCheck,120)});
-addEventListener('orientationchange',()=>{clearTimeout(rotT);rotT=setTimeout(rotCheck,250)});
-rotCheck();
+fsBox.querySelector('.fsx').onclick=closeFs;
 addEventListener('resize',()=>{if(fsBox.classList.contains('on'))layoutFs()});
 addEventListener('keydown',e=>{if(e.key==='Escape'&&fsBox.classList.contains('on'))closeFs()});
 
 /* ---------- scaling ---------- */
-function fit(){[['#suFit','#suInner',1060],['#inFit','#inInner',1060],['#dbFit','#dbInner',1280],['#tbFit','#tbInner',1000],['#trSuFit','#trSuInner',1060]].forEach(([f,i,W])=>{const w=$(f).clientWidth;$(i).style.transform=`scale(${w/W})`})}
+function fit(){[['#suFit','#suInner',1060],['#inFit','#inInner',1060],['#dbFit','#dbInner',1280],['#tbFit','#tbInner',1000],['#trSuFit','#trSuInner',1060]].forEach(([f,i,W])=>{const w=$(f).clientWidth;$(i).style.transform=`scale(${w/W})`;$(i).style.setProperty('--u',w?(W/w).toFixed(4):1)})}
 try{new ResizeObserver(fit).observe(document.body)}catch(e){window.addEventListener('resize',fit)}fit();
 })();
 </script>
